@@ -1,0 +1,11 @@
+{
+  "_note": "Example (fictional): Fog Watch. Copy to design/bundle-groups.json and list your own folders. Globs are relative to the built folder; a file counts in the first group that matches; keys starting with _ are ignored.",
+  "initial": ["index.html", "assets/*.js", "assets/*.css", "fonts/*", "art/ui/**", "art/title/**", "audio/music/title*"],
+  "shared": ["art/towers/**", "art/fog/**", "audio/sfx/**"],
+  "night-1": ["art/nights/1/**"],
+  "night-2": ["art/nights/2/**"],
+  "night-3": ["art/nights/3/**"],
+  "night-4": ["art/nights/4/**"],
+  "night-5": ["art/nights/5/**"],
+  "night-6": ["art/nights/6/**", "audio/music/finale*"]
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Example (fictional, Fog Watch) for game-release/scripts/smoke.mjs run --steps. Copy to game/tests/smoke-steps.json and replace every step with your game's real path. Every click or key names the effect that must follow (expect). Steps open the URL with ?test=1, so window.__game is there; devOnly steps are skipped (listed as not checked) only when it is absent. On a canvas, prove a tap by its effect on state (expect.state), never by a screen that was already showing. Never copy the example texts into a real project.",
+  "steps": [
+    { "name": "title shows", "waitFor": { "text": "Play" } },
+    { "name": "title", "screenshot": true },
+    { "name": "start the game", "click": { "role": "button", "name": "Play" }, "expect": { "text": "Night 1" } },
+    { "name": "night 1 intro", "screenshot": true },
+    { "name": "skip intro", "key": "Space", "expect": { "selector": "#hud" } },
+    { "name": "place a lantern tower (canvas)", "click": { "at": [0.42, 0.55] }, "expect": { "state": { "path": "sim.towers.length", "gte": 1 } }, "devOnly": true },
+    { "name": "let the first wave run", "sleep": 30000 },
+    { "name": "first wave", "screenshot": true },
+    { "name": "jump to the result card", "goto": { "screen": "result", "params": { "night": 1, "won": true } }, "devOnly": true },
+    { "name": "itch.io link opens in a new tab with tags", "click": { "text": "More games" }, "expect": { "urlIncludes": "utm_source=fogwatch" }, "devOnly": true },
+    { "name": "back to title", "key": "Escape", "expect": { "text": "Play" }, "devOnly": true }
+  ]
+}

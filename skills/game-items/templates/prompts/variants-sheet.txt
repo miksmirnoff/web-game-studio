@@ -1,0 +1,18 @@
+Create a clean, wordless concept sheet with three clearly different designs of {{slot:item_name}} for a {{slot:genre}} browser game, side by side at the same scale, in the same side view and the same rendering, so one can be chosen.
+
+{{slot:refs}}
+
+Every design does the same job: {{slot:function}}. The three designs differ in silhouette and main shape, not only in color or small details.
+Left design: {{slot:variant_left}}
+Middle design: {{slot:variant_middle}}
+Right design: {{slot:variant_right}}
+
+{{slot:avoid}}
+
+Light stays inside each item's own lamps and slits; every beam, flash and spark is added later by the game. Every surface where a logo, letter or number could appear stays blank. A plain flat light-gray background (#F4F4F4), clear empty space between the three designs; the game adds the ground and the shadow.
+
+{{canon:era}}
+
+{{canon:style-objects}}
+
+Aspect ratio 21:9.

@@ -1,0 +1,5 @@
+Edit Image 1, the approved frame of {{slot:who}} holding {{slot:item}}: change only the pose to {{slot:pose}}. Keep the face, body, outfit, colors, item, facing and background exactly the same. Do not redesign the character.
+
+{{slot:pose_detail}} The item stays dark and calm: the flash, the beam and every other effect are added later by the game engine. A plain flat light-gray background (#F4F4F4) fills the rest of the frame.
+
+Aspect ratio 4:5.

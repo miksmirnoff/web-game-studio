@@ -1,0 +1,51 @@
+{
+  "id": "fish-market",
+  "version": 1,
+  "title": "Example (fictional): Fog Watch, Night 3 - Fish Market",
+  "note": "Example level data for scripts/render_schematic.py, from the plugin's fictional example. Coordinates are [col, row], origin top-left. Replace every value with the user's own level; keep the keys.",
+  "grid": { "cols": 15, "rows": 7, "cell_px": 192 },
+  "playfield_viewport": { "width": 667, "height": 375 },
+  "paths": [
+    {
+      "id": "north-alley",
+      "cells": [
+        [0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1],
+        [11, 2],
+        [11, 3], [10, 3], [9, 3], [8, 3], [7, 3], [6, 3], [5, 3], [4, 3], [3, 3],
+        [3, 4],
+        [3, 5], [4, 5], [5, 5], [6, 5], [7, 5], [8, 5], [9, 5], [10, 5], [11, 5], [12, 5], [13, 5]
+      ]
+    },
+    {
+      "id": "east-alley",
+      "joins": "north-alley",
+      "cells": [[14, 3], [13, 3], [12, 3], [11, 3]]
+    }
+  ],
+  "entrances": [
+    { "id": "north-alley", "cell": [0, 1], "source": "story: night 3, the fog comes into the market from two alleys" },
+    { "id": "east-alley", "cell": [14, 3], "source": "story: night 3, the fog comes into the market from two alleys" }
+  ],
+  "goal": { "id": "harbor-lamps", "cell": [13, 5], "source": "concept: creatures that reach the harbor lamps put them out (the lives)" },
+  "pads": [
+    { "id": "P1", "cell": [2, 0] },
+    { "id": "P2", "cell": [6, 0] },
+    { "id": "P3", "cell": [10, 0] },
+    { "id": "P4", "cell": [7, 2] },
+    { "id": "P5", "cell": [9, 2] },
+    { "id": "P6", "cell": [1, 4] },
+    { "id": "P7", "cell": [13, 4] },
+    { "id": "P8", "cell": [5, 6] },
+    { "id": "P9", "cell": [9, 6] },
+    { "id": "P10", "cell": [11, 6] }
+  ],
+  "props": [
+    { "id": "oil-barrels", "kind": "objective", "cell": [1, 6], "source": "story: the fishmonger asks the keeper to save his stalls and oil barrels" },
+    { "id": "lost-lantern", "kind": "stash", "cell": [12, 0], "source": "concept: one lost lantern hidden on every map" }
+  ],
+  "separators": [
+    { "kind": "water", "note": "market canal between lane 1 and lane 2", "cells": [[0, 2], [1, 2], [2, 2], [3, 2], [4, 2], [5, 2]] },
+    { "kind": "wall", "note": "low sea wall between lane 2 and lane 3", "cells": [[5, 4], [6, 4], [7, 4], [8, 4], [9, 4], [10, 4], [11, 4], [12, 4]] }
+  ],
+  "targets": { "path_cells": { "north-alley": [30, 40], "east-alley": [20, 30] }, "pads": 10, "pad_reach": 2, "min_touch_px": 44 }
+}

@@ -1,0 +1,42 @@
+{
+  "_comment": "Example (fictional): Fog Watch audio pilot for ../game-asset-generation/scripts/elevenlabs_batch.py (owned by game-asset-generation). 10 effects covering every family and both frequent and key-moment sounds, 4 takes each, plus the anchor theme in 4 variants. Copy to audio/jobs/pilot-01.json, replace the prompts with ones built from design/audio-plan.md and docs/TASTE.md, run --dry-run, show the table at GATE-SPEND. Keep each launch at 28 takes or fewer: split into sfx-pilot-01 (first 7 sounds), sfx-pilot-02 (last 3) and music-anchor-01. The runner reads only batch, out_dir, defaults and jobs; the _next_batches entries become their own job lists. Dry-run of the first batch: 28 takes, about 22 requested seconds: about 900 credits at the official 40 credits/s, about 84 at the 3.33 credits/s measured in the source project (Dec 2026 - estimate with the official rate until your probe measures yours). eleven_text_to_sound_v2 is retired on 2027-03-01: use v3 (verify live).",
+  "batch": "sfx-pilot-01",
+  "out_dir": "audio/raw/sfx-pilot-01",
+  "defaults": {
+    "takes": 4,
+    "sfx_model": "eleven_text_to_sound_v3",
+    "music_model": "music_v2_5",
+    "output_format": "mp3_44100_128",
+    "prompt_influence": 0.3
+  },
+  "jobs": [
+    {"id": "ui.tap", "kind": "sfx", "duration_seconds": 0.5,
+     "text": "A tiny warm rounded click with a soft attack, gentle and bright, no noise."},
+    {"id": "ui.buy", "kind": "sfx", "duration_seconds": 0.8,
+     "text": "A small pleasant coin chime, two bright rising bell notes, soft and clean, short shimmering tail."},
+    {"id": "lantern.place", "kind": "sfx", "duration_seconds": 0.8,
+     "text": "A brass lantern set down on a stone ledge, crisp bright metallic click-clack, then a light warm shimmer as the flame catches, short soft tail."},
+    {"id": "lantern.upgrade", "kind": "sfx", "duration_seconds": 1.5,
+     "text": "A rising sparkly arpeggio on soft bells into a warm, bright major chord, the glow of a lantern growing stronger, pleasant and rewarding."},
+    {"id": "beam.shot", "kind": "sfx", "duration_seconds": 0.5,
+     "text": "A clean rounded synth shot, soft attack, warm tone gliding up, gentle, no noise, no crackle."},
+    {"id": "fog.hit", "kind": "sfx", "duration_seconds": 0.5,
+     "text": "A soft muffled puff of mist being struck, rounded and airy, short, not harsh."},
+    {"id": "fog.dissolve", "kind": "sfx", "duration_seconds": 1.0,
+     "text": "A rounded bubbly poof of mist dispersing, soft airy whoosh fading upward, pleasant and light."}
+  ],
+  "_next_batches": {
+    "sfx-pilot-02": [
+      {"id": "wave.start", "kind": "sfx", "duration_seconds": 2.5,
+       "text": "A distant harbor bell rings twice through fog, warm synth swell rising underneath, alert but not alarming, long soft tail."},
+      {"id": "gull.ability", "kind": "sfx", "duration_seconds": 1.2,
+       "text": "Short punchy sci-fi sound-wave blast, rising synth chirp into a deep bassy pulse, bright and satisfying."},
+      {"id": "night.won", "kind": "sfx", "duration_seconds": 4.0,
+       "text": "A rising sparkly arpeggio on bells and warm synth pads into a big bright major chord with a long shimmering tail."}
+    ],
+    "music-anchor-01": [
+      {"id": "music.title", "kind": "music", "music_length_ms": 88000, "force_instrumental": true, "takes": 4,
+       "prompt": "Cozy-spooky harbor theme, warm analog synth pads, music box melody, soft upright bass, light brushed percussion, 84 BPM, D minor with a hopeful turn to F major, gentle and mysterious, builds slightly in the middle, ends on the downbeat without a fade so it can loop. Instrumental."}
+    ]
+  }
+}

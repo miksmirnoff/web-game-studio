@@ -1,0 +1,13 @@
+Using Image 1, the approved standing frame of {{slot:who}}, and Image 2, the approved item sheet of {{slot:item}}, create one full-body image of the same character holding the item. Image 1 is the only source for the face, body, outfit, colors and facing. Image 2 is used only for the item's shape, materials and colors. Do not redesign the character.
+
+{{canon:{{slot:id}}}}
+
+{{canon:{{slot:item_id}}}}
+
+{{slot:grip}} The character faces the lower-right corner of the image, exactly as in Image 1. The item is dark and calm: the game adds every light effect. A plain flat light-gray background (#F4F4F4) fills the rest of the frame; the game adds the ground and the shadow.
+
+{{canon:era}}
+
+{{canon:style-characters}}
+
+Aspect ratio 4:5.

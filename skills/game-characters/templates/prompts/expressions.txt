@@ -1,0 +1,13 @@
+Create a clean, wordless expression sheet of {{slot:who}}: four head-and-shoulders busts of the same character in a 2x2 grid, all at the same scale, turned 10 to 15 degrees toward the viewer, light from the upper left.
+
+Image 1 is the approved turnaround sheet of this character and the only source for the face, hair, outfit and colors: keep them exactly the same. Do not redesign the character.
+
+{{canon:{{slot:id}}}}
+
+Top left: {{slot:mood_1}}. Top right: {{slot:mood_2}}. Bottom left: {{slot:mood_3}}. Bottom right: {{slot:mood_4}}. Both hands empty and out of the frame. A plain flat light-gray background (#F4F4F4) fills the rest of the frame.
+
+{{canon:era}}
+
+{{canon:style-characters}}
+
+Aspect ratio 1:1.

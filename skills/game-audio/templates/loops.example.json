@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "loops": [
+    {
+      "id": "music.title",
+      "source": "audio/approved/music.title-c.mp3",
+      "start": 0.512,
+      "loopStart": 8.1214,
+      "loopEnd": 73.8357,
+      "xfade": 0.3,
+      "rho": 0.81,
+      "bpm": 84.0,
+      "beatsPerBar": 4,
+      "bars": 23,
+      "bassCorr": 0.97,
+      "match": 0.94,
+      "seamUncorrectedDb": 2.58,
+      "seamCorrectedDb": -0.12,
+      "sampleRate": 48000,
+      "file": "audio/approved/music.title.loop.wav",
+      "fileLoopStart": 7.6094,
+      "fileLoopEnd": 73.3237,
+      "seamJumpDb": 0.04
+    }
+  ]
+}

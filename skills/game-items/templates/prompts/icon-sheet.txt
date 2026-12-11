@@ -1,0 +1,13 @@
+Using Image 1, the approved {{slot:source}}, create one clean, wordless sheet of {{slot:count}} small game icons for a {{slot:genre}} browser game, {{slot:layout}}, evenly spaced on a plain flat light-gray background (#F4F4F4). Image 1 is used only for the shapes, materials and colors of the objects; do not copy its layout or background.
+
+Icons, {{slot:order}}: {{slot:icons}}
+
+{{canon:icon-block}}
+
+Each icon is one compact object, slightly turned toward the viewer, filling most of its space, with a bold simple silhouette, thick parts and light colors that stay readable when the icon is shown very small. Every icon stands alone with clear empty space around it; nothing touches or overlaps a neighbor. Each icon stands on the bare background; the game draws every frame, badge and ring around it.
+
+{{canon:era}}
+
+{{canon:style-objects}}
+
+Aspect ratio {{slot:aspect}}.

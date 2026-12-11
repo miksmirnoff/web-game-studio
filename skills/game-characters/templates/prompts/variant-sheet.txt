@@ -1,0 +1,15 @@
+Create a clean, wordless character turnaround sheet of {{slot:who}}, a variant of the character in Image 1 for a {{slot:genre}} browser game.
+
+Image 1 is the approved turnaround sheet of the base character. Use it only for the outfit, gear, colors, rendering, camera and layout. The face, body and hair come only from the description below.
+
+{{canon:{{slot:id}}}}
+
+{{slot:face}}
+
+{{canon:era}}
+
+Show exactly four full-body views in one row, at the same scale and at eye level: front, three-quarter front, side profile, three-quarter back. Feet together, arms held slightly away from the body, both hands empty and relaxed. Every surface where a logo, letter or number could appear stays blank. A plain flat light-gray background (#F4F4F4) fills the rest of the frame; the game adds the ground and the shadow.
+
+{{canon:style-characters}}
+
+Aspect ratio 4:3.

@@ -1,0 +1,40 @@
+{
+  "_about": "Rules for design/script/strings.csv, read by strings_check.py, text_tells.py (--rules) and capture_lines.mjs. Measure every container in the running game at the smallest window (the smallest row of design/viewports.json) with the longest placeholder values, then write chars_per_line and max_lines here. Example values are for the fictional Fog Watch at 667x375; replace them with your measurements, and fill the term lists with the user's own. Language: copy the primary tag from design/concept.md › Game text language(s) (BCP 47, e.g. ru, en-US); strings_check.py fails while it is empty. spelling: \"us\" or \"uk\" only when the language is English, else null. For a language outside the Latin range (Cyrillic, Greek, CJK, Arabic…) list the game's font files in glyphs.font_files from the first package. Example (fictional Fog Watch): banned_terms [{\"term\": \"turret\", \"use\": \"lantern\"}], old_terms [{\"term\": \"coins\", \"now\": \"oil\", \"since\": \"D-014\"}], proper_nouns [\"Maren\", \"Pip\", \"Saltmere\"].",
+  "language": "",
+  "spelling": null,
+  "smallest_viewport": "667x375",
+  "split_at": 110,
+  "containers": {
+    "cutscene":    {"kind": "dialogue",  "chars_per_line": 56, "max_lines": 2, "split": true, "selector": "#cutscene .line", "measured": "667x375 DPR2, 16px font"},
+    "comms":       {"kind": "dialogue",  "chars_per_line": 40, "max_lines": 2, "split": true, "selector": "#comms .text", "measured": "667x375 DPR2"},
+    "narration":   {"kind": "narration", "chars_per_line": 56, "max_lines": 3, "split": true, "selector": "#cutscene .narration"},
+    "hint":        {"kind": "hint",      "chars_per_line": 45, "max_lines": 2, "selector": "#hint"},
+    "tooltip":     {"kind": "ui",        "chars_per_line": 34, "max_lines": 3},
+    "hud":         {"kind": "label",     "chars_per_line": 14, "max_lines": 1},
+    "button":      {"kind": "label",     "chars_per_line": 16, "max_lines": 1},
+    "name":        {"kind": "name",      "chars_per_line": 16, "max_lines": 1},
+    "card":        {"kind": "ui",        "chars_per_line": 30, "max_lines": 3},
+    "result":      {"kind": "ui",        "chars_per_line": 40, "max_lines": 2},
+    "error_title": {"kind": "error",     "chars_per_line": 30, "max_lines": 1},
+    "error_body":  {"kind": "error",     "chars_per_line": 44, "max_lines": 6},
+    "credits":     {"kind": "credits",   "chars_per_line": 48, "max_lines": 2},
+    "store_short": {"kind": "outward",   "max_chars": 140}
+  },
+  "placeholders": {
+    "keeper": {"max_len": 20, "sample": "WWWWWWWWWWWWWWWWWWWW"},
+    "n": {"max_len": 3, "sample": "100"}
+  },
+  "glyphs": {
+    "ascii": true,
+    "allowed_extra": "—–…×−·“”",
+    "font_files": []
+  },
+  "case": {"store_as": "sentence", "display": "sentence", "check_kinds": ["label"]},
+  "input_verbs": {"source_word": "tap", "forbidden_in_source": ["click", "clicks", "clicking", "clicked"]},
+  "banned_terms": [],
+  "old_terms": [],
+  "exceptions": {},
+  "no_leading_the_kinds": ["name"],
+  "proper_nouns": [],
+  "acronyms": ["OK"]
+}

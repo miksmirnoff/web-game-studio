@@ -1,0 +1,5 @@
+{
+  "_comment": "Worst-case goto params per screen for ui_probe.mjs --params (format: {\"<screen id>\": {goto params}}). Copy to design/ui-probe-params.json if missing, then replace the entries with your own screen ids from design/ui-spec.md section 4 and the state that makes each screen widest: the last level, maximum upgrades, the longest names and lines. Params are the debug contract's goto params (../game-engine/references/debug-contract.md section 1.1, from the game-ux-ui skill folder). Example entries are the plugin fixture's screens (level, dialogue); keys starting with _ are ignored.",
+  "level": {"level": 1, "seed": 3},
+  "dialogue": {"line": "d.01", "placeholders": {"keeper": "WWWWWWWWWWWWWWWWWWWW"}}
+}

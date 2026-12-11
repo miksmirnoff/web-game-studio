@@ -1,0 +1,9 @@
+# Example (fictional) — never copy into the user's files. Fog Watch sample rows for design/script/strings.csv; strings_check.py skips this comment line.
+id,order,screen,context,speaker,container,max_chars,author,state,text
+c0.01,10,c0,"harbor-dusk background; lamps lit, then going out one by one",Narrator,cutscene,,agent,draft,"Saltmere was a small harbor town where every window had a lamp, and the lighthouse kept the fishing fleet off the rocks."
+c0.02,20,c0,the last harbor lamp goes out,Maren,cutscene,,agent,draft,"Pip, the harbor lamps just went out, all ten of them, and I can't see the end of the pier."
+c1.01,110,c1,fog fills the lighthouse window,Murk,cutscene,,agent,placeholder,"I am the Murk, and I am tired of your little fires, {keeper}."
+hint.n1.wave,210,n1,before wave 1; wave button pulses,-,hint,,agent,draft,Take your time building. The first wave won't start until you tap the wave button.
+hud.nights_left,300,battle,top bar counter,-,hud,,agent,approved,Nights left
+btn.start_night,310,map,primary button on the night map,-,button,,agent,approved,Start night
+err.gpu_lost.title,900,overlay,graphics lost overlay title,-,error_title,,user,locked,"Oops, the picture is gone"

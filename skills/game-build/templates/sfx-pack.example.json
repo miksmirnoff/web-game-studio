@@ -1,0 +1,9 @@
+{
+  "_comment": "Example (fictional). Sounds in sprite order for `asset_manifest.py audio --sfx`. Per-sound options come from design/audio-plan.md (game-audio); files from audio/export/sfx/.",
+  "sounds": [
+    { "id": "sfx.lantern.place", "file": "audio/export/sfx/lantern.place.mp3", "gain": 0.9, "minGap": 0.05 },
+    { "id": "sfx.ui.tap", "file": "audio/export/sfx/ui.tap.mp3", "gain": 0.7, "minGap": 0.04, "pitchSpread": 0.03 },
+    { "id": "sfx.wave.start", "file": "audio/export/sfx/wave.start.mp3", "gain": 1.0, "key": true },
+    { "id": "sfx.wisp.fade", "file": "audio/export/sfx/wisp.fade.mp3", "gain": 0.8, "minGap": 0.06, "maxVoices": 3, "pitchSpread": 0.05 }
+  ]
+}

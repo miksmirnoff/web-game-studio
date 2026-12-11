@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "_comment": "Example (fictional, Fog Watch). Copy to the registry path named in design/build-brief.md and replace every entry. file is relative to base; source is the approved original; fallback: code:<fn> | still:<id> | silence | none: <reason>. Audio lives in the audio manifest written by `asset_manifest.py audio`; pass it to `check --manifest`.",
+  "base": "game/public",
+  "budgets_mb": {
+    "image": 8,
+    "audio": 6,
+    "video": 0,
+    "font": 0.3,
+    "total": 18
+  },
+  "assets": [
+    {
+      "id": "avatar.maren",
+      "type": "image",
+      "file": "assets/avatars/maren.webp",
+      "source": "art/characters/maren/approved/portrait-v2.png",
+      "fallback": "code:drawAvatar",
+      "screens": [
+        "cutscene",
+        "dialog"
+      ],
+      "note": "asset_crop.py avatar, 256 px, circle, margin 0.03"
+    },
+    {
+      "id": "portrait.maren",
+      "type": "image",
+      "file": "assets/portraits/maren.webp",
+      "source": "art/characters/maren/approved/portrait-v2.png",
+      "fallback": "code:drawPortraitSilhouette",
+      "screens": [
+        "cutscene"
+      ],
+      "note": "asset_crop.py portrait, 768 px face template"
+    },
+    {
+      "id": "backdrop.harbor-night1",
+      "type": "image",
+      "file": "assets/backgrounds/harbor-night1.webp",
+      "source": "art/locations/harbor/approved/night1-v4.png",
+      "fallback": "code:drawHarborFlat",
+      "screens": [
+        "night"
+      ],
+      "note": "2560 px wide; pads and paths drawn by code from level data"
+    },
+    {
+      "id": "icon.oil",
+      "type": "image",
+      "file": "assets/icons/oil.webp",
+      "source": "art/items/_icons/currency/cut-v2/oil.png",
+      "fallback": "code:drawOilGlyph",
+      "screens": [
+        "shop",
+        "result"
+      ],
+      "note": "96 px for a 48 px card slot; HUD uses the code glyph"
+    },
+    {
+      "id": "font.ui",
+      "type": "font",
+      "file": "fonts/ui-latin.woff2",
+      "source": "third-party font, OFL",
+      "fallback": "none: the loading screen waits up to 4 s, then system font with a logged warning"
+    }
+  ]
+}

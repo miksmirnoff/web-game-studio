@@ -1,0 +1,11 @@
+{
+  "_comment": "The one viewport matrix of the project (design/viewports.json; game-studio scaffolds it from this template, game-ux-ui fills it in place from design/concept.md 3.3 Devices and input). Same rows as design/ui-spec.md section 1. game-testing's viewport_walk.mjs reads this file itself (priority: --viewport > the steps file's viewports > this file > its built-in default; never pipe ui_spec_check.py --print-viewport-args into it) and game-ux-ui's ui_probe.mjs reads it by default. Row: id (lowercase a-z 0-9 -, unique), w and h in CSS px, dpr, input touch or mouse (tablet = touch), why. Ids match the walk's default matrix. Replace the laptop row with the user's own window (CSS px = screenshot px / DPR). Drop rows the concept does not target, never the smallest window (for a portrait-only game the smallest window is its portrait phone row). Portrait games (orientation rule portrait or both) add {\"id\": \"phone-p\", \"w\": 390, \"h\": 844, \"dpr\": 3, \"input\": \"touch\"}.",
+  "viewports": [
+    {"id": "phone-s",     "w": 667,  "h": 375,  "dpr": 2, "input": "touch", "why": "smallest supported landscape phone"},
+    {"id": "phone-l",     "w": 844,  "h": 390,  "dpr": 3, "input": "touch", "why": "modern phone"},
+    {"id": "tablet",      "w": 1024, "h": 768,  "dpr": 2, "input": "touch", "why": "4:3 window; narrow for its height"},
+    {"id": "laptop",      "w": 1300, "h": 750,  "dpr": 2, "input": "mouse", "why": "short laptop window (replace with the user's own)"},
+    {"id": "desktop",     "w": 1440, "h": 900,  "dpr": 2, "input": "mouse", "why": "reference desktop"},
+    {"id": "full-hd",     "w": 1920, "h": 1080, "dpr": 1, "input": "mouse", "why": "large desktop"}
+  ]
+}

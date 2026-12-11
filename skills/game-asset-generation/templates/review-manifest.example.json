@@ -1,0 +1,46 @@
+{
+  "title": "Example (fictional) - Maren frames and first sounds, round 1",
+  "round": "maren-sfx-r1",
+  "instructions": "Judge Maren at phone size first (36 px); for clicks press x6 to hear them the way the game repeats them.",
+  "real_size": {"desktop": 100, "phone": 36},
+  "grounds": ["#efeae0", "#252a33"],
+  "items": [
+    {
+      "id": "maren.stand",
+      "label": "Maren stand frame",
+      "moment": "hero select and battle",
+      "kind": "image",
+      "current": "../characters/maren/approved/sheet-v1.png",
+      "variants": [
+        {"key": "A", "file": "../characters/maren/raw/stand-v1-a.png", "note": "job 7f3a, 2 credits"},
+        {"key": "B", "file": "../characters/maren/raw/stand-v1-b.png", "note": "job 7f3b, 2 credits"}
+      ]
+    },
+    {
+      "id": "ui.click",
+      "label": "Button click",
+      "moment": "every tap on a button",
+      "kind": "audio",
+      "repeat": 6,
+      "repeat_ms": 160,
+      "current": "../../audio/approved/ui-click-old.mp3",
+      "variants": [
+        {"file": "../../audio/raw/sfx-pilot-01/ui.click-a.mp3"},
+        {"file": "../../audio/raw/sfx-pilot-01/ui.click-b.mp3"},
+        {"file": "../../audio/raw/sfx-pilot-01/ui.click-c.mp3"},
+        {"file": "../../audio/raw/sfx-pilot-01/ui.click-d.mp3"}
+      ]
+    },
+    {
+      "id": "music.title",
+      "label": "Title theme",
+      "moment": "title screen, loops",
+      "kind": "audio",
+      "loop": {"loop_start": 8.0, "loop_end": 72.0},
+      "variants": [
+        {"file": "../../audio/raw/music-anchor/music.title-a.mp3", "gain_db": -3.1, "note": "88 s, fades at end"},
+        {"file": "../../audio/raw/music-anchor/music.title-b.mp3", "gain_db": -1.4, "note": "64 s, cuts off"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "batch": "sfx-pilot-01",
+  "out_dir": "audio/raw/sfx-pilot-01",
+  "defaults": {
+    "takes": 4,
+    "sfx_model": "eleven_text_to_sound_v3",
+    "music_model": "music_v2_5",
+    "output_format": "mp3_44100_128",
+    "prompt_influence": 0.3
+  },
+  "jobs": [
+    {"id": "ui.click", "kind": "sfx", "duration_seconds": 0.5, "prompt_file": "design/audio-plan.md",
+     "text": "A tiny warm rounded click with a soft attack, gentle and bright, no noise."},
+    {"id": "lantern.place", "kind": "sfx", "duration_seconds": 0.8,
+     "text": "A brass lantern set down on a stone ledge, crisp bright metallic click-clack, then a light warm shimmer as the flame catches, short soft tail."},
+    {"id": "fog.dissolve", "kind": "sfx", "duration_seconds": 1.0,
+     "text": "A rounded bubbly poof of mist dispersing, soft airy whoosh fading upward, pleasant and light."},
+    {"id": "night.won", "kind": "sfx", "duration_seconds": 4.0,
+     "text": "A rising sparkly arpeggio on bells and warm synth pads into a big bright major chord with a long shimmering tail."},
+    {"id": "music.title", "kind": "music", "music_length_ms": 30000, "force_instrumental": true, "takes": 1,
+     "prompt": "Cozy-spooky harbor theme, warm analog synth pads, music box melody, soft upright bass, light brushed percussion, 84 BPM, D minor with a hopeful turn to F major, gentle and mysterious, ends on the downbeat without a fade so it can loop. Instrumental."}
+  ]
+}

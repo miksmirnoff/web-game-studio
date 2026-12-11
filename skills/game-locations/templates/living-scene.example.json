@@ -1,0 +1,28 @@
+{
+  "scene": "harbor-night",
+  "note": "Example (fictional) spec for scripts/scene_audit.py, from the plugin's made-up game; never copy its values. Units: source-image pixels and seconds. Replace every value; keep the keys.",
+  "source_size": [3840, 2160],
+  "fit": "cover",
+  "anchor": [0.5, 0.5],
+  "clip_to_image": true,
+  "viewports_note": "No viewports key: scene_audit.py audits every row of design/viewports.json (the project's one viewport matrix). Add \"viewports\": [{\"id\": \"phone-s\", \"w\": 667, \"h\": 375}] only to audit other windows.",
+  "px_per_meter": 14,
+  "layers": [
+    { "id": "fog-bank-left", "bbox": [0, 420, 900, 260], "moves": true, "motion": "breathe", "note": "cut by the left edge: breathes in place, never scrolls" },
+    { "id": "fog-bank-mid", "bbox": [1500, 380, 700, 200], "moves": true, "motion": "drift", "drift_px": 120 },
+    { "id": "lighthouse-beam", "bbox": [2700, 0, 1140, 900], "moves": true, "motion": "code", "note": "drawn by code, not in the image" }
+  ],
+  "occluders": [
+    { "id": "breakwater", "bbox": [3300, 1380, 540, 260], "shape": "contour" },
+    { "id": "viaduct-tunnel", "bbox": [0, 980, 420, 180], "shape": "contour" }
+  ],
+  "movers": [
+    { "id": "ferry", "kind": "boat", "track": "bay-far", "sprite_size": [360, 120], "start": [-400, 1500], "end": [4240, 1500], "duration_s": 60, "period_s": 97, "phase_s": 0, "speed_kmh": [8, 40] },
+    { "id": "trawler", "kind": "boat", "track": "bay-near", "sprite_size": [300, 140], "start": [4200, 1720], "end": [-360, 1720], "duration_s": 75, "period_s": 131, "phase_s": 40, "speed_kmh": [5, 30] },
+    { "id": "night-train", "kind": "train", "track": "viaduct", "sprite_size": [380, 70], "start": [200, 1070], "end": [4300, 1070], "duration_s": 13, "period_s": 113, "phase_s": 20 },
+    { "id": "gull-flock", "kind": "bird", "track": "sky", "sprite_size": [220, 90], "start": [-260, 260], "end": [4120, 180], "duration_s": 34, "period_s": 59, "phase_s": 9, "speed_kmh": [20, 60] }
+  ],
+  "periods": { "beam-turn": 12, "lamp-flicker": 7.3, "buoy-bob": 5.9 },
+  "clock": { "model": "shared", "exact_loop_s": 0 },
+  "readers": ["title", "night-3-intro", "ending"]
+}

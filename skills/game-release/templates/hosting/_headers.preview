@@ -1,0 +1,30 @@
+# _headers for a PREVIEW (Netlify and Cloudflare Pages read this file at the root of
+# the uploaded folder). Copy to <release folder>/_headers. Swap for _headers.launch at
+# the public launch. Lines starting with # are comments.
+#
+# Caching: long cache only for files whose names contain a content hash (or that never
+# change under the same name); index.html is always revalidated, so a deploy reaches
+# players on the next load. Adjust the paths to your build's hashed folders.
+
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/index.html
+  Cache-Control: no-cache
+
+/
+  Cache-Control: no-cache
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Uncomment only for builds that need threads (SharedArrayBuffer). Every resource the
+# game loads from another origin must then allow it (CORS / CORP), or it will not load.
+# /*
+#   Cross-Origin-Opener-Policy: same-origin
+#   Cross-Origin-Embedder-Policy: require-corp

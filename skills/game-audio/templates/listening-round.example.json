@@ -1,0 +1,58 @@
+{
+  "title": "Fog Watch (fictional example) - sound pilot, round 1",
+  "round": "sfx-pilot-r1",
+  "instructions": "Listen to the current sound first (if any), then takes A-D. Frequent sounds: press xN to hear them as the game repeats them. Pick one take, or redo with a note on what to change. Then Copy choices and paste into the chat.",
+  "items": [
+    {
+      "id": "ui.tap",
+      "label": "Button tap",
+      "moment": "every button press - frequent; trimmed to ~0.08 s in post",
+      "kind": "audio",
+      "repeat": 6,
+      "repeat_ms": 140,
+      "variants": [
+        {"file": "../raw/sfx-pilot-01/ui.tap-a.mp3"},
+        {"file": "../raw/sfx-pilot-01/ui.tap-b.mp3"},
+        {"file": "../raw/sfx-pilot-01/ui.tap-c.mp3"},
+        {"file": "../raw/sfx-pilot-01/ui.tap-d.mp3"}
+      ]
+    },
+    {
+      "id": "lantern.place",
+      "label": "Place a lantern tower",
+      "moment": "placing a tower - occasional",
+      "kind": "audio",
+      "current": "../approved/placeholder/lantern.place.mp3",
+      "variants": [
+        {"file": "../raw/sfx-pilot-01/lantern.place-a.mp3"},
+        {"file": "../raw/sfx-pilot-01/lantern.place-b.mp3"},
+        {"file": "../raw/sfx-pilot-01/lantern.place-c.mp3"},
+        {"file": "../raw/sfx-pilot-01/lantern.place-d.mp3"}
+      ]
+    },
+    {
+      "id": "night.won",
+      "label": "Night won",
+      "moment": "end of a won night - key moment, music ducks under it",
+      "kind": "audio",
+      "variants": [
+        {"file": "../raw/sfx-pilot-02/night.won-a.mp3"},
+        {"file": "../raw/sfx-pilot-02/night.won-b.mp3"},
+        {"file": "../raw/sfx-pilot-02/night.won-c.mp3"},
+        {"file": "../raw/sfx-pilot-02/night.won-d.mp3"}
+      ]
+    },
+    {
+      "id": "music.title",
+      "label": "Title theme (anchor)",
+      "moment": "title and menu; every other theme will grow from the one you pick",
+      "kind": "audio",
+      "variants": [
+        {"file": "../raw/music-anchor-01/music.title-a.mp3"},
+        {"file": "../raw/music-anchor-01/music.title-b.mp3"},
+        {"file": "../raw/music-anchor-01/music.title-c.mp3"},
+        {"file": "../raw/music-anchor-01/music.title-d.mp3"}
+      ]
+    }
+  ]
+}

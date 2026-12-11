@@ -1,0 +1,12 @@
+{
+  "_about": "Bands read by game-testing's balance_sim.mjs (--targets). Copy to design/balance-targets.json and replace every band. level: number, \"2-6\" or \"*\"; metric: winRate | win3 | timeMin | extras.<name>[.mean|.p10|.p50|.p90] (default mean); min/max as shares (0.85 = 85%) or minutes. Every band says who set it. Example values are fictional (Fog Watch: 6 nights, 8 waves per night, a wave every 30 s, about 4-5 minutes per night).",
+  "source": "agent-proposed",
+  "decision": null,
+  "bands": [
+    { "persona": "novice", "level": 1, "metric": "winRate", "min": 0.85, "max": 1.0, "source": "agent-proposed" },
+    { "persona": "novice", "level": "2-5", "metric": "win3", "min": 0.8, "source": "agent-proposed" },
+    { "persona": "novice", "level": 6, "metric": "winRate", "min": 0.45, "max": 0.6, "source": "agent-proposed" },
+    { "persona": "average", "level": "*", "metric": "timeMin", "min": 4, "max": 5, "source": "agent-proposed" },
+    { "persona": "expert", "level": "*", "metric": "winRate", "min": 0.95, "source": "agent-proposed" }
+  ]
+}

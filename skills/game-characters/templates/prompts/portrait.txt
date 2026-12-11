@@ -1,0 +1,17 @@
+Create a clean, wordless dialogue portrait of {{slot:who}}: one head-and-shoulders bust for a {{slot:genre}} browser game.
+
+Image 1 is the approved turnaround sheet of this character and the only source for the face, hair, outfit and colors: keep them exactly the same. Do not redesign the character.
+
+{{canon:{{slot:id}}}}
+
+{{slot:mood}}
+
+{{canon:portrait-framing}}
+
+A plain flat light-gray background (#F4F4F4) fills the rest of the frame.
+
+{{canon:era}}
+
+{{canon:style-characters}}
+
+Aspect ratio 1:1.

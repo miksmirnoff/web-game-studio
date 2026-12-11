@@ -1,0 +1,68 @@
+{
+  "_note": "Example (fictional): Fog Watch. Copy to design/perf-budget.json and replace every number with the budget the user locked in design/engine.md \u00a76.13. Read by scripts/perf_probe.mjs (profiles.*) and scripts/bundle_report.py (bundle). p90 is the engine template's frame metric; p95/p99/longest add the hitch view.",
+  "profiles": {
+    "desktop": {
+      "frame": {
+        "p90_ms": 18,
+        "p95_ms": 20,
+        "p99_ms": 33,
+        "longest_ms": 100,
+        "long_frames_max": 3,
+        "min_fps": 55
+      },
+      "loading": {
+        "max_s": 3.5,
+        "max_frame_ms": 60,
+        "monotonic": true
+      },
+      "memory": {
+        "baked_mb_max": 200,
+        "js_heap_mb_max": 300
+      },
+      "enemies": {
+        "cap": 60
+      }
+    },
+    "phone": {
+      "frame": {
+        "p90_ms": 33,
+        "p95_ms": 36,
+        "p99_ms": 50,
+        "longest_ms": 100,
+        "long_frames_max": 3,
+        "min_fps": 28
+      },
+      "loading": {
+        "max_s": 2.5,
+        "max_frame_ms": 80,
+        "monotonic": true
+      },
+      "memory": {
+        "baked_mb_max": 96
+      },
+      "enemies": {
+        "cap": 60
+      }
+    }
+  },
+  "bundle": {
+    "total_mb": 25,
+    "initial_gz_mb": 8,
+    "max_file_mb": 3,
+    "image_max_px": 2560,
+    "by_type_mb": {
+      "image": 15,
+      "audio": 8,
+      "video": 0,
+      "js": 2
+    },
+    "group_mb": {
+      "night-1": 2.5,
+      "night-2": 2.5,
+      "night-3": 2.5,
+      "night-4": 2.5,
+      "night-5": 2.5,
+      "night-6": 2.5
+    }
+  }
+}

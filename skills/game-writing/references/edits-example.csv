@@ -1,0 +1,5 @@
+# Example (fictional) — never copy into the user's files. Fog Watch sample rows for design/script/edits/edits_vN.csv; delete this comment line in a real edits file.
+id,old,new,why,group,occurrences,file,code_old,code_new
+c1.04,Then we light them again. Then we wait.,How many can we light tonight?,two-short skeleton; Maren asks instead of announcing,cutscene,,,,
+hint.n1.wave,,Take your time building. The first wave won't start until you tap the wave button.,hint names the trigger and the order of actions,hint,,,,
+c1.01,"I am the Murk, and I am tired of your little fires, {keeper}.","I am the Murk, {keeper}, and I am tired of your little fires.",user's wording from package v3,cutscene,,game/src/data/story.ts,"I am the Murk, and I am tired of your little fires, ${keeper}.","I am the Murk, ${keeper}, and I am tired of your little fires."

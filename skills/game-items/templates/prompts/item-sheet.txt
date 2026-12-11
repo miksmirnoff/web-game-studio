@@ -1,0 +1,17 @@
+Create a clean, wordless concept sheet of one game item, {{slot:item_name}}, for a {{slot:genre}} browser game, to serve as the design reference for every later image of this item.
+
+{{slot:refs}}
+
+{{canon:{{slot:id}}}}
+
+{{slot:function_chain}}
+
+Show the same item twice, side by side at the same scale: on the left a clean side view that shows its whole silhouette, on the right the same item as seen from the game camera, {{slot:game_view}}. Light stays inside the item's own lamps and slits; every beam, flash and spark is added later by the game. Every surface where a logo, letter or number could appear stays blank.
+
+A plain flat light-gray background (#F4F4F4) behind the item fills the rest of the frame; the game adds the ground and the shadow.
+
+{{canon:era}}
+
+{{canon:style-objects}}
+
+Aspect ratio 16:9.

@@ -1,0 +1,15 @@
+{
+  "name": "web-game-studio",
+  "description": "Marketplace for the web-game-studio plugin: make a browser game with Claude, from idea to release.",
+  "owner": {
+    "name": "Mike Smirnov (4dev.com)",
+    "url": "https://www.linkedin.com/in/miksmirnoff/"
+  },
+  "plugins": [
+    {
+      "name": "web-game-studio",
+      "source": "./",
+      "description": "Make a browser game with Claude, from idea to release: 18 skills (a conductor and 17 stages), review agents and scripts, free routes when there is no budget, and gates before spending, locking, deploying and publishing."
+    }
+  ]
+}

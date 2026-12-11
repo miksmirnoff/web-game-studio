@@ -1,0 +1,11 @@
+{
+  "_comment": "Example (fictional). Landmarks in source pixels, read on `trace_part.py grid` at about 1 % precision. frames get the same transform as their portrait.",
+  "template": { "size": 768, "eye": 0.49, "eye_chin": 0.165, "face_w": 0.32 },
+  "portraits": [
+    { "id": "maren", "file": "art/characters/maren/approved/portrait-v2.png",
+      "eye_y": 612, "chin_y": 905, "face_l": 702, "face_r": 1214,
+      "frames": ["art/characters/maren/approved/portrait-v2-blink.png", "art/characters/maren/approved/portrait-v2-talk.png"] },
+    { "id": "pip", "file": "art/characters/pip/approved/portrait-v1.png",
+      "eye_y": 540, "chin_y": 760, "face_l": 760, "face_r": 1190, "frames": [] }
+  ]
+}

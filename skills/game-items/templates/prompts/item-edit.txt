@@ -1,0 +1,3 @@
+Edit Image 1, the approved {{slot:what}} of {{slot:item_name}}: {{slot:change}}. Keep everything else exactly the same: {{slot:keep}}, the materials and colors, the framing and the plain flat light-gray background (#F4F4F4).
+
+Aspect ratio {{slot:aspect}}.

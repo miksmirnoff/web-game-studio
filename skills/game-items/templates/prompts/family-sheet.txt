@@ -1,0 +1,17 @@
+Create a clean, wordless concept sheet of {{slot:count}} {{slot:family}} of one family for a {{slot:genre}} browser game, arranged {{slot:layout}}, all at the same scale on the same plinth, each seen from the game camera, {{slot:game_view}}.
+
+{{slot:refs}}
+
+{{canon:tower-block}}
+
+{{slot:lineup}}
+
+{{slot:members}}
+
+Each structure keeps its own distinct silhouette and one big main object on top of the shared base. Light stays inside the lamps and slits; every beam, sound ring and flash is added later by the game. Every surface where a logo, letter or number could appear stays blank. A plain flat light-gray background (#F4F4F4), clear empty space between the structures; the game adds the ground and the shadow.
+
+{{canon:era}}
+
+{{canon:style-objects}}
+
+Aspect ratio 16:9.

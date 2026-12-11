@@ -1,0 +1,33 @@
+{
+  "name": "web-game-studio",
+  "version": "0.1.0",
+  "description": "Make a browser game with Claude, from idea to release. Stage-by-stage workflows with scripts: idea and story frame, characters, locations and items with AI image models (Higgsfield, Nano Banana, GPT Image, Seedream, FLUX and others), music and sound effects (ElevenLabs or alternatives), UX/UI, engine choice, building the game from concepts, playtesting for difficulty, function and clarity, living dialogue and UI copy, performance and loading, release with rollbacks, game goal and metrics, and a project journal any new agent session can continue from. Free routes when there is no budget. Gates stop for the user's yes before money is spent, a decision is locked, a build is deployed or anything is published.",
+  "author": {
+    "name": "Mike Smirnov (4dev.com)",
+    "url": "https://www.linkedin.com/in/miksmirnoff/"
+  },
+  "homepage": "https://github.com/miksmirnoff/web-game-studio",
+  "repository": "https://github.com/miksmirnoff/web-game-studio",
+  "keywords": [
+    "game-dev",
+    "web-game",
+    "browser-game",
+    "html5-game",
+    "game-design",
+    "concept-art",
+    "ai-image-generation",
+    "higgsfield",
+    "elevenlabs",
+    "sound-design",
+    "ux-ui",
+    "playtesting",
+    "game-balance",
+    "itch-io",
+    "tower-defense",
+    "visual-novel",
+    "roguelite",
+    "puzzle",
+    "pixel-art"
+  ],
+  "license": "MIT"
+}

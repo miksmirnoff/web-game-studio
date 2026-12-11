@@ -1,0 +1,15 @@
+Create a clean, wordless character turnaround sheet of {{slot:who}}, a {{slot:role}} for a {{slot:genre}} browser game, to serve as the design reference for every later image of this character.
+
+Image 1 is used only as a style reference: match its rendering, outlines and shading; the body, face, outfit and colors come only from the description below.
+
+{{canon:{{slot:id}}}}
+
+{{canon:era}}
+
+Show exactly four full-body views of the same character in one row, at the same scale and at eye level: front, three-quarter front, side profile, three-quarter back. Feet together, arms held slightly away from the body, both hands empty and relaxed. Every surface where a logo, letter or number could appear stays blank.
+
+A plain flat light-gray background (#F4F4F4) behind the figures fills the rest of the frame; the game adds the ground and the shadow.
+
+{{canon:style-characters}}
+
+Aspect ratio 4:3.

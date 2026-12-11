@@ -1,0 +1,24 @@
+{
+  "_about": "Steps for game-testing's viewport_walk.mjs (--steps). Copy to game/tests/walk.json and replace screens, labels and state paths with your game's. Example (fictional): Fog Watch — never copy its content into a real project. The walk opens the URL with ?test=1 (debug API). Viewports come from design/viewports.json unless listed here. The drag is mouseOnly because the example is a tap game (touch drags need touch-action: none on the canvas). 'frames' via step pauses the game clock: the step after it calls resume before anything real-time.",
+  "url": "http://localhost:5173/",
+  "allowHosts": [],
+  "thresholds": {"touch": {"minTarget": 44, "minGap": 8, "minFont": 10}, "mouse": {"minTarget": 24, "minGap": 4, "minFont": 11.5}},
+  "steps": [
+    {"action": "call", "method": "seed", "args": [1]},
+    {"action": "shot", "name": "title"},
+    {"action": "key", "key": "Tab", "expectFocus": "button", "continueOnFail": true},
+    {"action": "click", "text": "Play", "expect": {"path": "screen", "equals": "map"}},
+    {"action": "shot", "name": "map"},
+    {"action": "click", "text": "Night 1", "expect": {"path": "screen", "equals": "night"}, "settle": 300},
+    {"action": "waitState", "path": "night.phase", "equals": "build", "timeout": 10000},
+    {"action": "shot", "name": "night-build"},
+    {"action": "drag", "from": {"text": "Lantern"}, "to": {"x": 0.42, "y": 0.55}, "steps": 12, "expect": {"path": "sim.towers.length", "gte": 1}, "continueOnFail": true, "mouseOnly": true},
+    {"action": "goto", "screen": "dialogue", "params": {"line": "n1.intro.03", "placeholders": {"name": "WWWWWWWWWWWW"}}},
+    {"action": "shot", "name": "dialogue-longest-name"},
+    {"action": "goto", "screen": "result", "params": {"outcome": "loss", "level": 1, "wave": 7}},
+    {"action": "shot", "name": "result-loss"},
+    {"action": "goto", "screen": "harbor-scene"},
+    {"action": "frames", "name": "harbor-loop", "times": [0, 1, 2.5, 5], "via": "step"},
+    {"action": "call", "method": "resume"}
+  ]
+}

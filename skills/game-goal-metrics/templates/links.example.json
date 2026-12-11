@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy to design/links.json. base_url: the one site the game links to ('' = no URL yet, every link and call to action stays hidden). source: the game slug. campaign: leave '' until the user names it - never invent one. touch: link | inert | pass-through (what a finger tap on this element does). old_sources: slugs used before a rename, so check flags leftovers.",
+  "base_url": "https://example.com/",
+  "source": "fog-watch",
+  "medium": "game",
+  "campaign": "",
+  "old_sources": [],
+  "placements": [
+    {"id": "title-logo", "screen": "title", "touch": "link", "note": "creator mark under the menu; 44 px hit area; menu buttons come first in tab order"},
+    {"id": "win-card", "screen": "night won", "touch": "link", "note": "compact card under Continue; >= 20 px from the primary button"},
+    {"id": "final-card", "screen": "ending", "touch": "link", "note": "the main call to action after night 6"},
+    {"id": "authors-link", "screen": "authors", "touch": "link", "note": "creator portfolio, inside the Authors dialog"},
+    {"id": "hud-mark", "screen": "battle HUD", "touch": "inert", "note": "small mark next to pause; a link only under a fine pointer"},
+    {"id": "cutscene-mark", "screen": "cutscenes", "touch": "pass-through", "note": "a tap advances the scene"}
+  ]
+}

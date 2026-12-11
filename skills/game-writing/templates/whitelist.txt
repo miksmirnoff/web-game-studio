@@ -1,0 +1,7 @@
+# design/script/whitelist.txt — phrases repeated on purpose (terms, callbacks, catchphrases used once per act).
+# text_tells.py does not flag repeated phrases that contain these. One phrase per line; multi-word only.
+# Fog Watch examples (fictional) — delete them and list the user's own phrases:
+little fires
+harbor lamps
+nights left
+heart of the Murk

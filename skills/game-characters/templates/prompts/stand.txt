@@ -1,0 +1,11 @@
+Using Image 1, the approved turnaround sheet of {{slot:who}}, create a single full-body image of the same character standing in a relaxed idle stance, facing the lower-right corner of the image, exactly like the second figure on the sheet. Image 1 is the only source for the face, body, outfit and colors: keep them exactly the same. Do not redesign the character.
+
+{{canon:{{slot:id}}}}
+
+Weight on both feet, both hands empty and relaxed at the sides. The whole figure fits in the frame with a small margin above the head and below the shoes. A plain flat light-gray background (#F4F4F4) fills the rest of the frame; the game adds the ground and the shadow.
+
+{{canon:era}}
+
+{{canon:style-characters}}
+
+Aspect ratio 4:5.
